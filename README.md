@@ -37,7 +37,7 @@ My site: [what it's for, who joins, and what they pay]
 | [maintenance/](maintenance/) | Scripts that build and check the guide |
 | [MAINTAINING.md](MAINTAINING.md) | How to update it |
 
-For WordPress itself, use the [WordPress guide for agents](https://github.com/WordPress/agent-guide). For coding skills, see [WordPress/agent-skills](https://github.com/WordPress/agent-skills).
+For WordPress itself, use the [WordPress guide for agents](https://github.com/WordPress/agent-guide). For coding skills, see [caseproof/memberpress-agent-skills](https://github.com/caseproof/memberpress-agent-skills) and [WordPress/agent-skills](https://github.com/WordPress/agent-skills).
 
 ## Check your changes
 

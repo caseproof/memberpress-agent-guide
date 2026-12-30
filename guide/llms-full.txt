@@ -70,7 +70,11 @@ The full list is [going-live.md](core/going-live.md).
 
 ## Coding skills
 
-For general WordPress work, install the matching skills from [WordPress/agent-skills](https://github.com/WordPress/agent-skills). MemberPress skills in the same form are on the way.
+When you write code for a MemberPress site, install the matching skills from [caseproof/memberpress-agent-skills](https://github.com/caseproof/memberpress-agent-skills), and for general WordPress work from [WordPress/agent-skills](https://github.com/WordPress/agent-skills).
+
+```bash
+npx skills add caseproof/memberpress-agent-skills --list
+```
 
 ## Building versus running
 
