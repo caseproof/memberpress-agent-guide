@@ -8,7 +8,7 @@
       "wordpress": "6.5",
       "php": "7.4",
       "mysql": "8.0",
-      "source": "the plugin header of MemberPress 1.14.5 and the MemberPress docs"
+      "source": "WordPress and PHP: the plugin header of MemberPress 1.14.5. MySQL: the MemberPress technical requirements page."
     }
   },
   "wordpress": {
