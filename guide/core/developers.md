@@ -10,7 +10,7 @@ updated: 2026-12-30
 
 ## REST API and webhooks: the Developer Tools add-on
 
-MemberPress's REST API and webhooks come with the **Developer Tools** add-on, included in the **Scale** plan. Once the add-on is active, the full list of routes and their fields is shown inside the plugin, at **MemberPress > Developer > REST API**, not on the public docs. Read it there for the installed version. Routes live under `/wp-json/mp/v1/`, for example `/wp-json/mp/v1/memberships` and `/wp-json/mp/v1/members`.
+MemberPress's REST API and webhooks come with the **Developer Tools** add-on, included in the **Scale** plan. Once the add-on is active, the full list of routes and their fields is shown inside the plugin, at **MemberPress > Developer > REST API** (the docs call the menu **Developers**), not on the public docs. Read it there for the installed version. Routes live under `/wp-json/mp/v1/`, for example `/wp-json/mp/v1/memberships` and `/wp-json/mp/v1/members`.
 
 - Requests send the API key that Developer Tools provides in the `MEMBERPRESS-API-KEY` HTTP header. The owner copies the key from the add-on's screens into the server's environment. Basic Auth with a WordPress Application Password also works, for a user with the `remove_users` capability.
 - The key gives full access to member and payment data: keep it on the server, in an environment variable or the server's secret store, never in a browser, a public repository or a chat. The owner finds it and puts it there; don't ask for it in chat.

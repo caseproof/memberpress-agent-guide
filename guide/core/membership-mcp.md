@@ -23,7 +23,7 @@ Changes show a preview first. Refunds, cancellations and deletions wait for the 
 
 ## How the owner connects it
 
-1. **Install the plugin.** In **MemberPress > Add-ons**, search for "MCP" and click **Install Add-on** (this needs an active MemberPress license). Or download the zip from [membershipmcp.ai/start](https://membershipmcp.ai/start/) and upload it under **Plugins > Add New > Upload Plugin**.
+1. **Install the plugin.** In **MemberPress > Add-ons**, install the free **Membership MCP** add-on (this needs an active MemberPress license). Or download the zip from [membershipmcp.ai/start](https://membershipmcp.ai/start/) and upload it under **Plugins > Add New > Upload Plugin**.
 2. **Connect the site.** Click **Connect to Membership MCP**, and sign in or create a free account. The AI starts with **Read only** access; the owner can change that on the plugin's **Settings** tab.
 3. **Add it to the AI app.** The plugin's **Home** tab shows the site's MCP address with a **Copy** button. Add it as a connector in Claude, ChatGPT, Cursor or Claude Code, and sign in.
 

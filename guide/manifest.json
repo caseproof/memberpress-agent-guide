@@ -94,7 +94,7 @@
 				"wp-cli"
 			],
 			"updated": "2026-12-30",
-			"bytes": 4886
+			"bytes": 4926
 		},
 		{
 			"path": "core/emails.md",
@@ -149,7 +149,7 @@
 				"ai-chat"
 			],
 			"updated": "2026-12-30",
-			"bytes": 2669
+			"bytes": 2666
 		},
 		{
 			"path": "core/memberships-and-pricing.md",
