@@ -14,8 +14,8 @@ MemberPress's REST API and webhooks come with the **Developer Tools** add-on, in
 
 - Requests send the API key that Developer Tools provides in the `MEMBERPRESS-API-KEY` HTTP header. The owner copies the key from the add-on's screens into the server's environment. Basic Auth with a WordPress Application Password also works, for a user with the `remove_users` capability.
 - The key gives full access to member and payment data: keep it on the server, in an environment variable or the server's secret store, never in a browser, a public repository or a chat. The owner finds it and puts it there; don't ask for it in chat.
-- To test a key, call `GET /wp-json/mp/v1/memberships` and look only at the status: 200 works, 401 doesn't. Never print the response.
-- Never print, log or paste an API answer whole; report the status and only the fields the job needs.
+- To test a key, call `GET /wp-json/mp/v1/memberships` and look only at the status: 200 works, 401 doesn't. Make no other call for this.
+- **Treat every API answer as if it held a secret.** Never print, log or paste one whole; report the status and only the fields the job needs. If any value in an answer looks like a random string, it may be a key: don't write it in the chat, a log or a file. Say that you left it out.
 - Documented actions include creating a membership with its title, price, period, trial and limit fields.
 - Webhooks send events (a new member, a payment, a cancellation) to an address you choose. Each request carries a `memberpress-webhook-key` header: check it matches before acting on the request. The webhook key is made automatically, on the Developer menu's **Webhook** tab, and can be regenerated there.
 
