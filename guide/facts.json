@@ -1,0 +1,22 @@
+{
+  "_note": "Version facts this guide was checked against. Updated by hand; see MAINTAINING.md.",
+  "checked": "2026-12-30",
+  "memberpress": {
+    "checked_version": "1.14.5",
+    "where_to_get_it": "The owner's account on memberpress.com. Not in the WordPress.org plugin directory.",
+    "requires": {
+      "wordpress": "6.5",
+      "php": "7.4",
+      "mysql": "8.0",
+      "source": "the plugin header of MemberPress 1.14.5 and the MemberPress docs"
+    }
+  },
+  "wordpress": {
+    "requirements": "https://wordpress.org/about/requirements/"
+  },
+  "dates": {
+    "paypal_standard_new_payments_end": "2027-01",
+    "uk_subscription_rules_from": "2027-01-01"
+  },
+  "https": "required for live Stripe payments"
+}

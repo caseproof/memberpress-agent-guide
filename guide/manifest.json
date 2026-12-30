@@ -1,0 +1,335 @@
+{
+	"name": "memberpress-agent-guide",
+	"entry": "skill.md",
+	"full": "llms-full.txt",
+	"facts": "facts.json",
+	"checked": "2026-12-30",
+	"pages": [
+		{
+			"path": "skill.md",
+			"title": "memberpress",
+			"description": "The MemberPress guide for AI agents. Read first when a person wants a membership site, paid content, online courses, a club or association site, or a community on WordPress with MemberPress, or already runs MemberPress and wants something changed. Covers setup, memberships, access rules, checkout and payments, emails, caching, going live, site types, the REST API and Membership MCP.",
+			"covers": [
+				"entry",
+				"routing",
+				"memberpress"
+			],
+			"updated": "2026-12-30",
+			"bytes": 6193
+		},
+		{
+			"path": "intents.md",
+			"title": "Intents",
+			"description": "Common goals on a MemberPress site (sell a membership, close a page, add a yearly plan, take a test payment, go live) mapped to short answers and the page to read.",
+			"covers": [
+				"intents",
+				"routing",
+				"memberships",
+				"access",
+				"payments",
+				"emails"
+			],
+			"updated": "2026-12-30",
+			"bytes": 4635
+		},
+		{
+			"path": "core/access-rules.md",
+			"title": "Access rules",
+			"description": "Close pages, posts, categories, files or parts of a page to non-members with MemberPress rules; what a visitor sees; one rule per item; and the leaks to check.",
+			"covers": [
+				"rules",
+				"access",
+				"protect-content",
+				"unauthorized",
+				"paywall",
+				"drip",
+				"leaks"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3960
+		},
+		{
+			"path": "core/canceling-and-refunds.md",
+			"title": "Canceling and refunds",
+			"description": "How members cancel their own subscriptions, what happens to their access, gateways that can't cancel from the site, and how refunds work.",
+			"covers": [
+				"cancel",
+				"cancellation",
+				"refunds",
+				"account-page",
+				"subscriptions"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2408
+		},
+		{
+			"path": "core/checkout-and-payments.md",
+			"title": "Checkout and payments",
+			"description": "Connect a payment gateway, which gateways each plan includes, the cart trap that leaves a sign-up page unable to take money, and PayPal Standard ending in January 2027.",
+			"covers": [
+				"payments",
+				"gateways",
+				"stripe",
+				"paypal",
+				"square",
+				"authorize-net",
+				"offline",
+				"cart",
+				"checkout"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3861
+		},
+		{
+			"path": "core/developers.md",
+			"title": "For developers",
+			"description": "Talking to MemberPress from code: the Developer Tools add-on (REST API and webhooks), the MemberPress SDK (server side only), importing data, and hooks in your own plugin.",
+			"covers": [
+				"developers",
+				"rest-api",
+				"webhooks",
+				"sdk",
+				"import",
+				"hooks",
+				"wp-cli"
+			],
+			"updated": "2026-12-30",
+			"bytes": 4886
+		},
+		{
+			"path": "core/emails.md",
+			"title": "Emails and reminders",
+			"description": "Which MemberPress emails send by themselves, which must be added (renewal and card-expiry reminders), and making sure email arrives.",
+			"covers": [
+				"emails",
+				"reminders",
+				"renewal",
+				"failed-payment",
+				"receipts",
+				"smtp"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2879
+		},
+		{
+			"path": "core/going-live.md",
+			"title": "Going live",
+			"description": "The checklist before a MemberPress site takes its first real member: hosting, license, payments, access, emails, caching, legal pages and a real purchase.",
+			"covers": [
+				"launch",
+				"go-live",
+				"checklist",
+				"shipping"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3195
+		},
+		{
+			"path": "core/install-and-license.md",
+			"title": "Install MemberPress and activate the license",
+			"description": "Where the plugin comes from, how to install it, how the license works, and what happens without one.",
+			"covers": [
+				"install",
+				"license",
+				"setup-wizard",
+				"staging"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3613
+		},
+		{
+			"path": "core/membership-mcp.md",
+			"title": "Membership MCP",
+			"description": "Building a site is this guide's job; running it day to day from an AI chat is Membership MCP's. What it is, how an owner connects it, and when to point them to it.",
+			"covers": [
+				"mcp",
+				"membership-mcp",
+				"running",
+				"reports",
+				"ai-chat"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2669
+		},
+		{
+			"path": "core/memberships-and-pricing.md",
+			"title": "Memberships and pricing",
+			"description": "Create a membership plan: price, recurring or one-time billing, interval, trial, payment limits, and how several plans fit together.",
+			"covers": [
+				"memberships",
+				"products",
+				"pricing",
+				"recurring",
+				"one-time",
+				"trial",
+				"groups",
+				"upgrades"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3638
+		},
+		{
+			"path": "core/page-caching.md",
+			"title": "Page caching",
+			"description": "Which MemberPress addresses and cookies to leave out of page caching and host caches, so logins, checkout and members' pages keep working.",
+			"covers": [
+				"caching",
+				"performance",
+				"cdn",
+				"host-cache",
+				"checkout"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2120
+		},
+		{
+			"path": "core/pages.md",
+			"title": "MemberPress pages",
+			"description": "The Thank You, Account and Login pages MemberPress needs, the cart pages, the unauthorized message, and what not to protect.",
+			"covers": [
+				"pages",
+				"thank-you",
+				"account",
+				"login",
+				"unauthorized",
+				"cart-pages"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2628
+		},
+		{
+			"path": "core/test-mode.md",
+			"title": "Test mode and a test purchase",
+			"description": "Run a full test purchase before anyone pays: Stripe's test mode, PayPal's sandbox, what to check, and how to switch to live.",
+			"covers": [
+				"testing",
+				"test-mode",
+				"sandbox",
+				"stripe",
+				"paypal",
+				"test-purchase"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3419
+		},
+		{
+			"path": "core/uk-rules.md",
+			"title": "UK subscription rules",
+			"description": "For sites with members in the UK, from January 1, 2027: what to tell the owner and which MemberPress docs to follow. This guide states no rules of its own.",
+			"covers": [
+				"uk",
+				"legal",
+				"subscriptions",
+				"reminders",
+				"cooling-off",
+				"compliance"
+			],
+			"updated": "2026-12-30",
+			"bytes": 1367
+		},
+		{
+			"path": "sites/index.md",
+			"title": "Site types",
+			"description": "The kinds of membership site this guide has profiles for, and the questions to ask before choosing one.",
+			"covers": [
+				"sites",
+				"index",
+				"routing"
+			],
+			"updated": "2026-12-30",
+			"bytes": 1622
+		},
+		{
+			"path": "sites/association.md",
+			"title": "Association with MemberPress",
+			"description": "A professional or trade association: yearly dues, member types, a members-only resource library, a directory, events, renewals and governance pages.",
+			"covers": [
+				"sites",
+				"association",
+				"professional",
+				"trade",
+				"dues",
+				"renewals",
+				"directory"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3569
+		},
+		{
+			"path": "sites/club.md",
+			"title": "Club with MemberPress",
+			"description": "A sports, hobby or social club: yearly or seasonal membership, family memberships, members' news and documents, events, and renewal reminders.",
+			"covers": [
+				"sites",
+				"club",
+				"sports-club",
+				"hobby",
+				"family",
+				"season",
+				"events"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3126
+		},
+		{
+			"path": "sites/coaching.md",
+			"title": "Coaching with MemberPress",
+			"description": "A coaching business: programs sold as memberships, client areas, sessions and bookings, and the CoachKit add-on.",
+			"covers": [
+				"sites",
+				"coaching",
+				"programs",
+				"clients",
+				"bookings",
+				"coachkit"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2951
+		},
+		{
+			"path": "sites/community.md",
+			"title": "Membership community with MemberPress",
+			"description": "A paid or free-plus-paid community: what to ask, the pages, MemberPress memberships and rules, forums, moderation, and the launch checklist.",
+			"covers": [
+				"sites",
+				"community",
+				"forums",
+				"paid-community",
+				"moderation"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3072
+		},
+		{
+			"path": "sites/online-courses.md",
+			"title": "Online courses with MemberPress",
+			"description": "Selling courses: one-time or subscription access, the MemberPress Courses add-on, lessons released over time, quizzes and certificates.",
+			"covers": [
+				"sites",
+				"courses",
+				"lms",
+				"lessons",
+				"drip",
+				"quizzes",
+				"certificates"
+			],
+			"updated": "2026-12-30",
+			"bytes": 3005
+		},
+		{
+			"path": "sites/paid-content.md",
+			"title": "Paid content and newsletters with MemberPress",
+			"description": "A paid publication or newsletter: free and paid posts, a metered paywall, monthly and yearly plans, and email.",
+			"covers": [
+				"sites",
+				"paid-content",
+				"newsletter",
+				"publication",
+				"paywall",
+				"subscriptions"
+			],
+			"updated": "2026-12-30",
+			"bytes": 2835
+		}
+	]
+}
